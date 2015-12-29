@@ -1,31 +1,5 @@
 # Researcher Wearable Camera User Guide
 
-[EQUIPMENT/SOFTWARE SETUP|equipmentSoftwareSetup]
-<do once for all devices before using them>
-
-[SET DEVICES TO START RECORDING|setDevicesStartRecording]
-<do every time before giving devices to a new research participant>
-
-[DOWNLOAD PARTICIPANT IMAGES|downloadParticipantData]
-<do every time after getting devices back from a new research participant>
-
-[ANNOTATE PARTICIPANT IMAGES|analyseParticipantData]
-<can be done anytime after participant data has been downloaded>
-
-[USING IMAGES TO ADD CONTEXT TO OTHER DATA|usingImagesToAddContextToOtherData]
-<can be done anytime after participant image data has been downloaded>
-
-[EXPORT ANNOTATED PARTICIPANT DATA FOR ANALYSIS|exportAnnotatedImageDataForAnalysis]
-<do when you want to analyse participant data in any statistical package (Excel, R, SPSS, Stata, etc.)>
-
-
-[Video Tutorial on using the SenseCam Browser|browserVideoTutorial] 
-
-[Click here on how to define the annotation schema|importExportAnnotationSchema]
-
-[Click here to manipulate data shown on the browser|manipulateBrowserData]
-
-[Other more detailed queries to get information from the database|databaseQueries]
 
 
 
