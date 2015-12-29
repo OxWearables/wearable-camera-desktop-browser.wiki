@@ -1,4 +1,4 @@
-! Researcher Wearable Camera User Guide
+# Researcher Wearable Camera User Guide
 
 [EQUIPMENT/SOFTWARE SETUP|equipmentSoftwareSetup]
 <do once for all devices before using them>
