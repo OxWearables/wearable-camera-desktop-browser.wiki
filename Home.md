@@ -1,12 +1,6 @@
 # Researcher Wearable Camera User Guide
 
-
-
-
-
-
-
-!! STEP 2: Look at Your Photos
+## STEP 2: Look at Your Photos
 * Once the photos are added you can look at them.
 * The photos are grouped into events. The main screen will show your event photos. You can use the (vertical) scroll bar on the right hand side to see more of the events. Also the little (horizontal) scroll bar on the top right allows you make the images appear bigger/smaller.
 * You can click on one of the event photos to see the photos within it. This will bring up a blue coloured screen. 
@@ -27,5 +21,5 @@
 * You may want to add a label to a set of images if you want to remember it or if you think you may want to look at it again. Adding the label will help you to find it again easier.
 When you click a photo for the important event from the main screen it will bring up the blue screen. Then click where it says “Click here to add a caption”, and simply enter your desired textual comment, which will automatically be stored.
 
-!! STEP 3: Close SenseCam browser
+## STEP 3: Close SenseCam browser
 * You can close the SenseCam photo browser by clicking the red “Close” button at the top right side of the screen. If a message comes up asking you to wait a few moments it means that the SenseCam has not finished deleting the photos from it. It is best to leave the computer and come back to it after 10 minutes or so. This process is finished whenever the red light turns off on top of the SenseCam.
