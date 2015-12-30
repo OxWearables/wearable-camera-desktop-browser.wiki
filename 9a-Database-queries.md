@@ -1,18 +1,18 @@
-!! EXTRACT DETAILED INFORMATION FROM BROWSER DATA
-<*Make sure to backup your database before performing any action!*>
+## EXTRACT DETAILED INFORMATION FROM BROWSER DATA
+<*Make sure to backup your database before performing any action*>
 
-!!! 1. BACKUP DATABASE (Using windows explorer)
+### 1. BACKUP DATABASE (Using windows explorer)
 * 1. Open windows explorer
 * 2. Browse to C:\AidenDoherty\DohertyBrowser
 * 3. Select "doherty_sensecam.db", then copy and paste the file into the same folder, renaming the new file to "doherty_sensecam_backup<date>.db" e.g. "doherty_sensecam_backup08102014.db"
 
-!!! 2. GET IMAGE LEVEL ANNOTATIONS (Using DB Browser for SQLite software)
-* 1. Open the SqliteBrowser software ([To install, see step 5 here|equipmentSoftwareSetup])
+### 2. GET IMAGE LEVEL ANNOTATIONS (Using DB Browser for SQLite software)
+* 1. Open the SqliteBrowser software ([To install, see step 5 here](1 Equipment software setup))
 * 2. Select "file" -> "open database"
 * 3. Browse to C:\AidenDoherty\DohertyBrowser and then select "doherty_sensecam.db", then press "open"
 * 4. Select the "Execute SQL" tab, and enter the following text:
 *note you have to change the green line in the text below to enter the relevant participant name* i.e. the name that appears in the dropdown list from the dohertyBrowser software
-{code:sql}
+```sql
 SELECT u.name, img.image_time, REPLACE(coding.annotation_name,',',' ') as annotation
  
 FROM Users AS u
@@ -26,7 +26,7 @@ LEFT OUTER JOIN SC_Browser_User_Annotations AS coding
 WHERE u.name = 'p16' -- CHANGE TO '<participantID>' e.g. 'P002'
  
 ORDER BY u.[user_id], img.image_time
-{code:sql}
+```
 * 5. Select the play button symbol (or press F5)
 *check that some data is returned, if not make sure you entered in the participant name exactly*
 * 6. Select the small icon to the bottom right, and click "export to csv"
@@ -42,13 +42,14 @@ Replace with:    ,
 {code:css}
 * 11. Click ctrl+s to save these changes, and close the file and wordpad
 
-!!! 3. GET SENSOR READINGS (Using DB Browser for SQLite software)
-* 1. Open the SqliteBrowser software ([To install, see step 5 here|equipmentSoftwareSetup])
+### 3. GET SENSOR READINGS (Using DB Browser for SQLite software)
+* 1. Open the SqliteBrowser software ([To install, see step 5 here](1 Equipment software setup))
 * 2. Select "file" -> "open database"
 * 3. Browse to C:\AidenDoherty\DohertyBrowser and then select "doherty_sensecam.db", then press "open"
 * 4. Select the "Execute SQL" tab, and enter the following text:
-*note you have to change the green line in the text below to enter the relevant participant name* i.e. the name that appears in the dropdown list from the dohertyBrowser software
-{code:sql}
+*note you have to change the green line in the text below to enter the relevant participant name*
+*i.e. the name that appears in the dropdown list from the dohertyBrowser software*
+```sql
 SELECT *
 FROM Sensor_Readings
 WHERE [user_id]=
@@ -57,7 +58,7 @@ WHERE [user_id]=
 	WHERE username='P001' -- CHANGE TO '<participantID>' e.g. 'P002'
 	)
 ORDER BY sample_time DESC
-{code:sql}
+```
 * 5. Select the play button symbol (or press F5)
 *check that some data is returned, if not make sure you entered in the participant name exactly*
 * 6. Select the small icon to the bottom right, and click "export to csv"
