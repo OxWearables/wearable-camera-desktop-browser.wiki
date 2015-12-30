@@ -5,7 +5,7 @@
 <here we "download" images from the camera which automatically wipes the camera clean, thus making it ready to be used again>
 * 1.	Navigate to your desktop, and click “DohertyBrowser”
 * 2.	Click the dropdown box in the middle of the opening screen to select a user
-** a.	If you select “<new participant>”, then enter a ParticipantID in the new text box that appears
+  * a.	If you select “<new participant>”, then enter a ParticipantID in the new text box that appears
 * 3.	Click the “START” button that appears
 * 4.	Plug the camera into your computer via the USB cable
 * 5.	Click the “Add” button
@@ -20,7 +20,7 @@
 * 3.	Select the “Settings” button on the left hand menu
 To get the most accurate synchronisation do the following as quickly as possible:
 * 4.	Plug the Autographer camera into your computer via the USB cable
-** a.	If your computer does not acknowledge the device is plugged in, try a different port
+  * a.	If your computer does not acknowledge the device is plugged in, try a different port
 * 5.	Press the synchronise clock button (under heading “Autographer”)
 * 6.	Disconnect the Autographer camera from your computer
 
