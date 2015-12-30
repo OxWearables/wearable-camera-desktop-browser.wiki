@@ -7,7 +7,7 @@
 * 2.	Run the “Windows_Installer_13.29.11r.exe” file which is located on the main/root folder of the Autographer (e.g. E: or F:). This will install the Autographer software
 
 ### 2. INSTALL RESEARCH SOFTWARE (DohertyBrowser)
-* 1.	Download [url:"DohertyBrowserInstaller.msi" https://sensecambrowser.codeplex.com/downloads/get/851027|https://sensecambrowser.codeplex.com/downloads/get/851027]
+* 1.	Download ![DohertyBrowserInstaller.msi](https://sensecambrowser.codeplex.com/downloads/get/851027)
 * 2.	Run the downloaded file “DohertyBrowserInstaller.msi”
 * 3.	If prompted to allow changes, click “yes”
 * 4.	Click next > next > next
