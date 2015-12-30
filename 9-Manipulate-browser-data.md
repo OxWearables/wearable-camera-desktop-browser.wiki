@@ -1,12 +1,12 @@
-!! MANIPULATE BROWSER DATA
-<*Make sure to backup your database before performing any action!*>
+## MANIPULATE BROWSER DATA
+*<Make sure to backup your database before performing any action!>*
 
-!!! 1. BACKUP DATABASE (Using windows explorer)
+### 1. BACKUP DATABASE (Using windows explorer)
 * 1. Open windows explorer
 * 2. Browse to C:\AidenDoherty\DohertyBrowser
 * 3. Select "doherty_sensecam.db", then copy and paste the file into the same folder, renaming the new file to "doherty_sensecam_backup<date>.db" e.g. "doherty_sensecam_backup08102014.db"
 
-!!! 2. DELETE PARTICIPANTS FROM DATABASE LIST (Using DB Browser for SQLite software)
+### 2. DELETE PARTICIPANTS FROM DATABASE LIST (Using DB Browser for SQLite software)
 * 1. Open the SqliteBrowser software ([To install, see step 5 here|equipmentSoftwareSetup])
 * 2. Select "file" -> "open database"
 * 3. Browse to C:\AidenDoherty\DohertyBrowser and then select "doherty_sensecam.db", then press "open"
