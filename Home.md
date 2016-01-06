@@ -1,5 +1,30 @@
 # Researcher Wearable Camera User Guide
 
+## STEP 1: Setup
+* [Equipment/software setup](1-Equipment-software-setup) 
+
+*do once for all devices before using them*
+* [Set devices to start recording](2-Set-devices-to-start-recording) 
+
+*do every time before giving devices to a new research participant*
+* [Download participant images](3-Downloading-participant-data) 
+
+*do every time after getting devices back from a new research participant*
+* [Annotate participant images](4-Analyse-participant-data) 
+
+*can be done anytime after participant data has been downloaded*
+* [Using images to add context to other data](5-Using-images-to-add-context-to-other-data) 
+
+*can be done anytime after participant image data has been downloaded*
+* [Export annotated participant data for analysis](6-Export-annotated-image-data-for-analysis) 
+
+*when you want to analyse participant data in any statistical package (Excel, R, SPSS, Stata, etc.)*
+* [Video tutorials for using the browser](7-Browser-video-tutorial)
+* [How to define the annotation schema](8-Import-export-annotation-schema)
+* [How to manipulate the browser database](9-Manipulate-browser-data)
+* [More detailed query information](9a-Database-queries)
+
+
 ## STEP 2: Look at Your Photos
 * Once the photos are added you can look at them.
 * The photos are grouped into events. The main screen will show your event photos. You can use the (vertical) scroll bar on the right hand side to see more of the events. Also the little (horizontal) scroll bar on the top right allows you make the images appear bigger/smaller.
